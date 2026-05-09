@@ -1,6 +1,6 @@
 A program using jna library to print a message to any corner of the screen
 
-Usage: java -jar demo-jna.jar
+Usage: java -jar demo-processbuilder.jar
 
 When program is running, type a command followed by return to change message location
 Commands:
@@ -10,5 +10,4 @@ Returning after a blank string refreshes the display.
 The bottom line of the console displays what the user is typing (so bl and br are actually the bottom-but-one line)
 
 Resources used:
-https://www.javaspring.net/blog/can-i-find-the-console-width-with-java/#step-1-add-jna-dependency
-https://www.javaspring.net/blog/can-i-find-the-console-width-with-java/#for-unix-like-systems-libc-ioctl
+https://www.javaspring.net/blog/can-i-find-the-console-width-with-java/#method-2-executing-system-commands
